@@ -187,13 +187,13 @@ public unsafe partial struct AgentKTGResult
     );
 
     /// <summary>
-    ///     关闭结果窗口并向打开者发送结束事件，参数为是否确认领取奖励。
+    ///     关闭结果窗口并向打开者发送结束事件。
     /// </summary>
-    /// <param name="confirmed">是否确认领取奖励。</param>
+    /// <param name="timedOut">是否因倒计时耗尽而自动结束。</param>
     [MemberFunction("48 89 5C 24 ?? 57 48 83 EC ?? 80 B9 ?? ?? ?? ?? ?? 48 8B D9 0F B6 FA")]
     public partial void Finish
     (
-        bool confirmed
+        bool timedOut
     );
 
     /// <summary>
